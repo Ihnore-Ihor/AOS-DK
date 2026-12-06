@@ -1,6 +1,6 @@
 # =============================================================================
 # AOS-DK | Lab 5 | SM_WPN_SigkillPike  (3ds Max 2027, pymxs)   -- Dorsal Arc Pike
-# Spec: Docs/AOS_Lab5_AI_Bots_Specification_EN.md  Section 2.2  (+ task brief overrides, see NAMING below)
+# Spec: Docs/02_Specs/AOS_Lab5_AI_Bots_Specification_EN.md  Section 2.2  (+ task brief overrides, see NAMING below)
 # Units: cm. Max space: +X = butt -> tip (strike axis), +Z up, +Y = UE LEFT (UE import flips Y).
 # Pivot = centre of the mount collar (0,0,0). Overall length 288 (X -26 .. +262).
 #   Mount collar  : dia 12, X -20..+20, with the 4 clamp flats -> grip section 8 x 8 (dia 8) over X -13..+13

@@ -5,14 +5,14 @@ AOS-DK | Генератор звіту до лабораторної робот�
 Движок верстки (поля 25/10/20/20 мм, Times New Roman 14, інтервал 1,5, абзацний відступ 1,25 см, рамки лістингів
 Courier New 10, таблиці, формули, колонтитул з номером сторінки) – без змін із Tools/generate_lab_report.py
 (клас Report, як і в Tools/generate_lab5_report.py). Тут перевизначено змінні поля титульного аркуша та тіло звіту.
-Титульний аркуш береться з Docs/Templates/Шаблон_звіту_ПРІ_2026.docx.
+Титульний аркуш береться з Docs/04_Academic/Templates/Шаблон_звіту_ПРІ_2026.docx.
 
-Джерела даних: Docs/AOS_Lab6_Animations_Specification_EN.md, Docs/Lab6/*.md, claude/AOS_Lab6_RainShadowFix_Report,
-claude/AOS_Lab6_ShadowMoonFix_Report, Saved/Lab6_Verify/*.json, Saved/Lab6_Posture_PIE.json, Saved/Lab6_*_Verify/;
+Джерела даних: Docs/02_Specs/AOS_Lab6_Animations_Specification_EN.md, Docs/03_Reports/*Lab6_*_ShortReport.md, Docs/03_Reports/2026-11-17_AOS_Lab6_RainShadowFix_Report.md,
+Docs/03_Reports/2026-11-17_AOS_Lab6_ShadowMoonFix_Report.md, Saved/Lab6_Verify/*.json, Saved/Lab6_Posture_PIE.json, Saved/Lab6_*_Verify/;
 фрагменти коду – з Source/AOS_DK/ та Tools/max_build_SK_WindGen.py. Усі скриншоти реальні (PIE та 3ds Max).
 
 Запуск:  python Tools/generate_lab6_report.py [--root <AOS_DK>] [--template <.docx>] [--out <.docx>]
-Результат: Docs/Звіт_ЛР6_Анімації_Ігор_Брайченко.docx
+Результат: Docs/04_Academic/Звіт_ЛР6_Анімації_Ігор_Брайченко.docx
 """
 from __future__ import annotations
 
@@ -32,7 +32,7 @@ from PIL import Image, ImageDraw, ImageFont              # noqa: E402
 # =====================================================================================================================
 # 1. Метадані (підміна констант движка до створення документа)
 # =====================================================================================================================
-TARGET_REL = Path("Docs") / "Звіт_ЛР6_Анімації_Ігор_Брайченко.docx"
+TARGET_REL = Path("Docs") / "04_Academic" / "Звіт_ЛР6_Анімації_Ігор_Брайченко.docx"
 base.LAB_NUMBER = 6
 base.TOPIC = "Реалізація ігрових анімацій"
 base.GOAL = ("Навчитися створювати ігрові анімації: покадрові, процедурні та керовані з коду для зброї персонажів, "

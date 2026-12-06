@@ -1,6 +1,6 @@
 # =============================================================================
 # AOS-DK | Lab 6 / Chat D | SK_Agro_WindGen  (3ds Max 2027, pymxs) -> FBX -> UE 5.7.4
-# Spec: Docs/AOS_Lab6_Animations_Specification_EN.md  §4.1 (T3-DCC).
+# Spec: Docs/02_Specs/AOS_Lab6_Animations_Specification_EN.md  §4.1 (T3-DCC).
 # Geometry: same primitives / proportions / material slots as b_wind_gen() in Tools/max_build_Atoll_Kit.py (M-15), split
 # into rigid elements and skinned 1 bone / vertex to 9 bones:
 #   WG_Root -> WG_Tower -> WG_Nacelle_Yaw (Z) -> { WG_TailVane (Z), WG_Light_Obstr, WG_Rotor_Hub (X) -> WG_Blade_0/1/2 (radial pitch) }

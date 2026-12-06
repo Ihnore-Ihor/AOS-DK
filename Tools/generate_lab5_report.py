@@ -6,15 +6,15 @@ AOS-DK | Генератор звіту до лабораторної робот�
 Движок верстки (поля 25/10/20/20 мм, Times New Roman 14, інтервал 1,5, абзацний відступ 1,25 см, рамки лістингів
 Courier New 10, таблиці, формули, колонтитул з номером сторінки) – без змін із Tools/generate_lab_report.py
 (клас Report). Тут перевизначено лише змінні поля титульного аркуша та тіло звіту, додано рамки-заповнювачі для
-скріншотів. Титульний аркуш береться з Docs/Templates/Шаблон_звіту_ПРІ_2026.docx.
+скріншотів. Титульний аркуш береться з Docs/04_Academic/Templates/Шаблон_звіту_ПРІ_2026.docx.
 
-Джерела даних: claude/AOS_Lab5_Reaper_Pike_DCC_Build_Report_2026-11-11.md (моделі, сокети),
-claude/AOS_Lab5_Phase2_BT_Nodes_Report_2026-11-11.md (Behavior Tree, C++), claude/AOS_Lab5_Deploy_PIE_Report_2026-11-11.md
+Джерела даних: Docs/03_Reports/2026-11-11_AOS_Lab5_Reaper_Pike_DCC_Build_Report.md (моделі, сокети),
+Docs/03_Reports/2026-11-11_AOS_Lab5_Phase2_BT_Nodes_Report.md (Behavior Tree, C++), Docs/03_Reports/2026-11-11_AOS_Lab5_Deploy_PIE_Report.md
 (арена, PIE 25/25) та Saved/Lab5_Reaper_PIE.json, Saved/Lab5_Followup_PIE.json; фрагменти коду – з
 Source/AOS_DK/Enemies/Reaper/.
 
 Запуск:  python Tools/generate_lab5_report.py [--root <AOS_DK>] [--template <.docx>] [--out <.docx>]
-Результат: Docs/Звіт_ЛР5_ШІ_Боти_Ігор_Брайченко.docx
+Результат: Docs/04_Academic/Звіт_ЛР5_ШІ_Боти_Ігор_Брайченко.docx
 """
 from __future__ import annotations
 
@@ -38,7 +38,7 @@ from docx.shared import Cm, Inches                               # noqa: E402
 # =====================================================================================================================
 # 1. Метадані (підміна констант движка до створення документа)
 # =====================================================================================================================
-TARGET_REL = Path("Docs") / "Звіт_ЛР5_ШІ_Боти_Ігор_Брайченко.docx"
+TARGET_REL = Path("Docs") / "04_Academic" / "Звіт_ЛР5_ШІ_Боти_Ігор_Брайченко.docx"
 base.LAB_NUMBER = 5
 base.TOPIC = "Реалізація NPC ботів з використанням засобів штучного інтелекту"
 base.GOAL = ("Навчитися створювати NPC ворогів зі скелетною сіткою та програмувати їхню поведінку засобами "

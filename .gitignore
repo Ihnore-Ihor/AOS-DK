@@ -97,7 +97,15 @@ Source/AOS_DK/Core/Tools/
 
 # Python bytecode
 __pycache__/
-Docs/
+# Docs: track only clean English Markdown (policy 2026-12-06, see Docs/README.md)
+Docs/*
+!Docs/README.md
+!Docs/00_Master/
+!Docs/01_Bibles/
+!Docs/02_Specs/
+!Docs/03_Reports/
+# Ukrainian originals stay local; Docs/04_Academic/, Docs/05_Screenshots/ and the backup folder are covered by Docs/*
+Docs/01_Bibles/*_UA.md
 claude/
 Claude outputs/
 *.docx

@@ -19,7 +19,7 @@
 # Offline preview / stats helpers: Claude outputs/Atoll_Stage1_WIP/*.py
 # STATUS 2026-11-15: WORK IN PROGRESS, saved on request before any DCC / engine run. All 18 builders and the layout run
 # headless (0 open edges, spec JSON builds). NOT yet run in 3ds Max, no FBX exported, nothing imported or placed in Unreal.
-# Still to write: the offline self-test block and Tools/ue_build_Atoll_City.py. Notes: Claude outputs/Atoll_Stage1_WIP/NOTES.md
+# Still to write: the offline self-test block and Tools/ue_build_Atoll_City.py. Notes: Docs/03_Reports/2026-11-15_Atoll_Stage1_WIP_NOTES.md
 # =============================================================================
 import math, json, os, random
 

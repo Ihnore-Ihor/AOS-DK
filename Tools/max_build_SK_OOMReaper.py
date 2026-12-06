@@ -1,6 +1,6 @@
 # =============================================================================
 # AOS-DK | Lab 5 | SK_OOMReaper  (3ds Max 2027, pymxs)  -- RPR-6 hexapod benthic walker
-# Spec: Docs/AOS_Lab5_AI_Bots_Specification_EN.md  Section 2.1  (+ task-brief overrides, see DEVIATIONS)
+# Spec: Docs/02_Specs/AOS_Lab5_AI_Bots_Specification_EN.md  Section 2.1  (+ task-brief overrides, see DEVIATIONS)
 # Units: cm. Max space: +X = forward (prow), +Z up, +Y = LEFT of the walker (UE import flips Y). Facing +X, scale 1.0.
 # Overall (stance, bind pose):  L 420 (prow jaws X+210 .. tail drum X-210) | W 280 (outer pad edge to outer pad edge)
 #                               H 180 (floor Z0 .. sensor-mast top)
